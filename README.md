@@ -7,7 +7,6 @@ Computer Science graduate and front-end developer. I build web apps with **React
 | Project | What it is | Links |
 |---|---|---|
 | **FreshCart** | Full e-commerce app: auth, products, cart, wishlist, cash and online payment, orders | [Live demo](https://freshcart-iota-woad.vercel.app/) · [Code](https://github.com/0mni3a/freshcart) |
-| **Social App** | Social media app built with React, TypeScript and Vite | [Live demo](https://0mni3a.github.io/Social_App/) · [Code](https://github.com/0mni3a/Social_App) |
 
 ## Tech stack
 
